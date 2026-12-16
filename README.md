@@ -46,9 +46,9 @@
 
 <br>
 
-<img src="images/h_awards.svg" alt="受賞・出場歴" width="100%">
+<img src="images/h_history.svg" alt="受賞・活動歴" width="100%">
 
-<img src="images/timeline.svg" alt="2026.01 みちびき災危通報ハッカソン MICHIBIKI GUARDIAN TAP を開発・発表 / 2026.06 STEAM JAPAN AWARD 2026 GOLD賞 / 2026.07 RoboCup 2026 世界大会 SSL Division A 5位タイ（KIKS） / 2026.09 自動運転AIチャレンジ2026 Sim to Real 部門 SIM予選5位（学生）・SIM決勝出場（GONZ）" width="100%">
+<img src="images/timeline2.svg" alt="2026.01 みちびき災危通報ハッカソン MICHIBIKI GUARDIAN TAP を開発・発表 / 2026.06 STEAM JAPAN AWARD 2026 GOLD賞 / 2026.07 RoboCup 2026 世界大会 SSL Division A 5位タイ（KIKS） / 2026.08 JAXA インターンシップ MADOCA-PPP を使ったクローラーロボットの自動運転の検証 / 2026.09 自動運転AIチャレンジ2026 Sim to Real 部門 SIM予選5位（学生）・SIM決勝出場（GONZ）" width="100%">
 
 <br>
 
@@ -58,5 +58,6 @@
 |---|---|
 | **名前** | 川上 彰斗（Akito Kawakami） |
 | **所属** | 豊田工業高等専門学校 電気・電子システム工学科 |
+| **インターンシップ** | JAXA 第一宇宙技術部門 衛星測位システム技術ユニット（2026年8〜9月）<br>MADOCA-PPP（MALIB）を使ったクローラーロボットの自動運転のパラメータ調整とデモの構成検討 |
 | **チーム** | KIKS（RoboCup SSL）・GONZ（自動運転AIチャレンジ）・KSK（STEAM JAPAN AWARD） |
 | **技術** | C++ ・ C ・ Python ・ PyTorch ・ ROS 2 ・ Autoware ・ Docker ・ Linux ・ Java ・ TypeScript |
