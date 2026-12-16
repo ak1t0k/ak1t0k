@@ -1,4 +1,4 @@
-<img src="images/banner.svg" alt="川上 彰斗 Akito Kawakami — 豊田工業高等専門学校 電気・電子システム工学科" width="100%">
+<img src="images/top.svg" alt="川上 彰斗 Akito Kawakami — 豊田工業高等専門学校 電気・電子システム工学科" width="100%">
 
 <br>
 
