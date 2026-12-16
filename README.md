@@ -1,15 +1,39 @@
-<p align="center">
-  <img src="images/banner.svg" alt="川上 彰斗 Akito Kawakami — 豊田工業高等専門学校 National Institute of Technology, Toyota College" width="100%" />
-</p>
+# 川上 彰斗 / Akito Kawakami
 
-<p align="center">
-  <img src="images/gonz-2026.svg" alt="自動運転AIチャレンジ Team GONZ — 2026 Sim to Real: SIM予選（学生クラス）5位、SIM決勝 試合最速ラップ 40.549秒。レースライン追従・追い越し・追突回避・壁の先読みを自作" width="100%" />
-</p>
+豊田工業高等専門学校 電気・電子システム工学科
+National Institute of Technology, Toyota College
 
-<p align="center">
-  <img src="images/kiks.svg" alt="RoboCup Small Size League — Team KIKS（豊田高専、since 2002）" width="100%" />
-</p>
+ロボットと自動運転のソフトウェアを作っています。
 
-<p align="center">
-  <img src="images/stack.svg" alt="Interests: ロボティクス, 自律移動, 自動運転, マルチエージェント, 衛星測位. Stack: C++, C, Python, PyTorch, ROS 2, Autoware, AWSIM, Docker, Linux, Java, TypeScript" width="100%" />
-</p>
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/gonz-white.png">
+  <img src="images/gonz-black.png" alt="GONZ" height="72">
+</picture>
+
+## 自動運転AIチャレンジ 2026 — Team GONZ
+
+Sim to Real 部門に出場。レーシングカートを走らせる制御ソフトを C++ で一から作りました。
+
+- **SIM予選 5位**（学生クラス）
+- **SIM決勝 試合最速ラップ 40.549 秒**
+- レースライン追従、追い越し、追突回避まで自作
+
+<br/>
+
+<img src="images/kiks.png" alt="KIKS" height="110">
+
+## RoboCup SSL — Team KIKS
+
+小型ロボット複数台で戦うサッカーリーグ「RoboCup Small Size League」に参加しています。
+
+<br/>
+
+## 興味
+
+ロボティクス ・ 自律移動 ・ 自動運転 ・ マルチエージェント ・ 衛星測位（GNSS / RTK / PPP）
+
+## 使っている技術
+
+C++ ・ C ・ Python ・ PyTorch ・ ROS 2 ・ Autoware ・ Docker ・ Linux ・ Java ・ TypeScript
