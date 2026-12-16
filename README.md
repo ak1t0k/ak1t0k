@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="images/gonz.svg" alt="自動運転AIチャレンジ Team GONZ — 2026 Sim to Real: SIM予選（学生クラス）5位、SIM決勝 試合最速ラップ 40.549秒。2027 End to End AI: 人間の運転を模倣学習、単独ラップ 36.2秒・ペナルティ0" width="100%" />
+  <img src="images/gonz.svg" alt="自動運転AIチャレンジ Team GONZ — 2026 Sim to Real: SIM予選（学生クラス）5位、SIM決勝 試合最速ラップ 40.549秒。レースライン追従・追い越し・追突回避・壁の先読みを自作" width="100%" />
 </p>
 
 <p align="center">
