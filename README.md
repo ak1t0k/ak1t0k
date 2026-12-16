@@ -1,37 +1,15 @@
 <p align="center">
-  <img src="images/banner.svg" alt="川上 彰斗 Akito Kawakami — National Institute of Technology, Toyota College" width="100%" />
+  <img src="images/banner.svg" alt="川上 彰斗 Akito Kawakami — 豊田工業高等専門学校 National Institute of Technology, Toyota College" width="100%" />
 </p>
 
 <p align="center">
-  <sub>ロボットと自動運転のソフトウェアを作っています ・ Building software for robots and autonomous vehicles</sub>
+  <img src="images/gonz.svg" alt="自動運転AIチャレンジ Team GONZ — 2026 Sim to Real: SIM予選（学生クラス）5位、SIM決勝 試合最速ラップ 40.549秒。2027 End to End AI: 人間の運転を模倣学習、単独ラップ 36.2秒・ペナルティ0" width="100%" />
 </p>
 
-<br/>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>AUTOMOTIVE AI CHALLENGE — TEAM GONZ</sub>
-      <h3>自動運転AIチャレンジ</h3>
-      <b>2026 · Sim to Real</b><br/>
-      レーシングカートの自動走行。レースライン追従と、横オフセットの動的計画法による追い越し制御を自作。学生クラス SIM 予選 5 位、SIM 決勝出場。
-      <br/><br/>
-      <b>2027 · End to End AI</b><br/>
-      LiDAR と車速から舵・アクセルを直接出すネットワークを、人間の運転の模倣学習で開発中。
-    </td>
-    <td width="50%" valign="top">
-      <sub>ROBOCUP SMALL SIZE LEAGUE — TEAM KIKS</sub>
-      <h3>RoboCup SSL</h3>
-      小型ロボットによるサッカー。複数台のロボットを協調させて戦う。
-      <br/><br/>
-      <b>Interests</b><br/>
-      Robotics · Autonomous navigation · Autonomous driving · Multi-agent systems · GNSS (RTK / PPP)
-    </td>
-  </tr>
-</table>
-
-<br/>
+<p align="center">
+  <img src="images/kiks.svg" alt="RoboCup Small Size League — Team KIKS（豊田高専、since 2002）" width="100%" />
+</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,pytorch,ros,docker,linux,java,ts,react,git&theme=dark" alt="C++, C, Python, PyTorch, ROS, Docker, Linux, Java, TypeScript, React, Git" />
+  <img src="images/stack.svg" alt="Interests: ロボティクス, 自律移動, 自動運転, マルチエージェント, 衛星測位. Stack: C++, C, Python, PyTorch, ROS 2, Autoware, AWSIM, Docker, Linux, Java, TypeScript" width="100%" />
 </p>
